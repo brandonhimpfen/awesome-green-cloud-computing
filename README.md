@@ -60,6 +60,7 @@
 - **[AWS Cost and Usage Report](https://aws.amazon.com/aws-cost-management/)** - Monitor and reduce costs while optimizing energy usage.
 - **[Google Cloud Operations Suite](https://cloud.google.com/products/operations)** - Tools for tracking sustainability metrics and resource efficiency.
 - **[Green Metrics Tool](https://github.com/greenmetrics)** - A tool for calculating the energy and carbon impact of cloud infrastructure.
+- **[carbon-region-picker](https://github.com/fabiocicerchia/carbon-region-picker)** - CLI that ranks cloud regions by real-time grid carbon intensity.
 
 ## Educational Resources
 
